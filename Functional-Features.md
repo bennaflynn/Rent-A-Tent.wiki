@@ -8,28 +8,31 @@ Rent-A-Tent (RAT) has various shipping containers placed in public areas around 
 
 The tents are rented out for 2 weeks at a time, and if the RAT user wishes they can extend the sign out time by 1 week for only $2**. Users can only rent out one tent at a time. The tents are tracked using RFID tags that monitor when the tents leave the containers and when they come back in to assure that RAT users don’t cheat and are not overcharged. 
 
-Essential: 
-•	User: Be able to create account
-•	User: Search for specific items and their subsequent containers
-•	User: Be able to search for containers by location
-•	User: View rental status and privacy-protected history
-•	User: See personal loan record and loan history
-•	User: Change password
-•	Admin: Add/update/delete items
-•	Admin: Add/update/delete products
-•	Admin: Add a new container
-•	Admin: See all rental records
-•	Admin (or automatic): Update contents of a container
+Essential:
+ 
+•	User: Be able to create account 
+•	User: Search for specific items and their subsequent containers 
+•	User: Be able to search for containers by location 
+•	User: View rental status and privacy-protected history 
+•	User: See personal loan record and loan history 
+•	User: Change password 
+•	Admin: Add/update/delete items 
+•	Admin: Add/update/delete products 
+•	Admin: Add a new container 
+•	Admin: See all rental records 
+•	Admin (or automatic): Update contents of a container 
 •	Admin: Update User profiles
 •	Admin: Search user history 
 •	Admin: Search containers and items
 
 Important:
+
 •	User: Extend the sign out period of equipment on loan
 •	User: Request items to be placed into containers
 •	User: Communicate with admin regarding specific equipment (i.e. to report damage)
 
 Nice to have:
+
 •	Suggest camping locations and activities
 •	Suggest community connections for users based on activity with the containers and equipment
 •	User reviews of equipment
