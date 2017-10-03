@@ -19,6 +19,7 @@ Essential:
 * Admin: Add a new item
 * Admin: Add a new container
 * Admin: See all loan records
+* Admin (or automatic): Update status of an item
 * Admin (or automatic): Update contents of a container
 * Admin: Update User profiles
 * Admin: Search user history 
