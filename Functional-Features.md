@@ -16,7 +16,8 @@ Essential:
 * User: View rental status and privacy-protected history
 * User: See personal loan record and loan history
 * User: Change password
-* Admin: Add a new item
+* Admin: Add/Update/Delete a product
+* Admin: Add/Update/Delete a new item
 * Admin: Add a new container
 * Admin: See all loan records
 * Admin (or automatic): Update status of an item
