@@ -10,33 +10,33 @@ The tents are rented out for 2 weeks at a time, and if the RAT user wishes they 
 
 Essential:
  
-•	User: Be able to create account 
-•	User: Search for specific items and their subsequent containers 
-•	User: Be able to search for containers by location 
-•	User: View rental status and privacy-protected history 
-•	User: See personal loan record and loan history 
-•	User: Change password 
-•	Admin: Add/update/delete items 
-•	Admin: Add/update/delete products 
-•	Admin: Add a new container 
-•	Admin: See all rental records 
-•	Admin (or automatic): Update contents of a container 
-•	Admin: Update User profiles
-•	Admin: Search user history 
-•	Admin: Search containers and items
+* •	User: Be able to create account 
+* •	User: Search for specific items and their subsequent containers 
+* •	User: Be able to search for containers by location 
+* •	User: View rental status and privacy-protected history 
+* •	User: See personal loan record and loan history 
+* •	User: Change password 
+* •	Admin: Add/update/delete items 
+* •	Admin: Add/update/delete products 
+* •	Admin: Add a new container 
+* •	Admin: See all rental records 
+* •	Admin (or automatic): Update contents of a container 
+* •	Admin: Update User profiles
+* •	Admin: Search user history 
+* •	Admin: Search containers and items
 
 Important:
 
-•	User: Extend the sign out period of equipment on loan
-•	User: Request items to be placed into containers
-•	User: Communicate with admin regarding specific equipment (i.e. to report damage)
+* •	User: Extend the sign out period of equipment on loan
+* •	User: Request items to be placed into containers
+* •	User: Communicate with admin regarding specific equipment (i.e. to report damage)
 
 Nice to have:
 
-•	Suggest camping locations and activities
-•	Suggest community connections for users based on activity with the containers and equipment
-•	User reviews of equipment
-•	Google map integration 
-•	Discount info
+* •	Suggest camping locations and activities
+* •	Suggest community connections for users based on activity with the containers and equipment
+* •	User reviews of equipment
+* •	Google map integration 
+* •	Discount info
 
 Some conditions apply.*Users pay $60 a year (Rent-A-Tent reserves the right to change prices at the end of a subscription period) **Tent rentals can only be extended twice, after which the user is notified and if the tent isn’t returned the full amount of the tent is charged.
